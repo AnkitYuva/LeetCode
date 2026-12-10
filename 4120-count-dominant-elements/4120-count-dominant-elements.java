@@ -16,9 +16,7 @@ class Solution {
                 }
             }else{
                 if(i + 1 < n){
-                    double avg = (nums[i-1] + nums[i+1])/2.0;
-                    int res = Double.compare(avg,nums[i]);
-                    if(res == -1 || res == 0){
+                    if(nums[i] * 2 >= nums[i-1] + nums[i+1]){
                         count++;
                     }
                 }
